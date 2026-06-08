@@ -1,0 +1,73 @@
+.money-details-container {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.balance-amount-details-section {
+  border: 2px solid #84cc16;
+  border-radius: 20px;
+  padding: 15px 30px;
+  margin: 15px;
+  background-color: #ecfccb;
+}
+
+.income-amount-details-section {
+  border: 2px solid #06b6d4;
+  border-radius: 20px;
+  padding: 15px 30px;
+  margin: 15px;
+  background-color: #cffafe;
+}
+
+.expenses-amount-details-section {
+  border: 2px solid #7c3aed;
+  border-radius: 20px;
+  padding: 15px 30px;
+  margin: 15px;
+  background-color: #ede9fe;
+}
+
+.amount-details-section {
+  display: flex;
+  align-items: center;
+}
+
+.amount-details-image {
+  width: 65px;
+  height: 65px;
+  margin-right: 30px;
+}
+
+.amount-detail-name {
+  color: #475569;
+  font-family: 'Roboto';
+  font-size: 18px;
+  font-weight: 500;
+}
+
+.amount {
+  color: #475569;
+  font-family: 'Roboto';
+  font-size: 22px;
+  font-weight: 500;
+}
+
+@media screen and (min-width: 768px) {
+  .money-details-container {
+    display: flex;
+    flex-direction: row;
+  }
+
+  .balance-amount-details-section {
+    width: 33%;
+  }
+
+  .income-amount-details-section {
+    width: 33%;
+  }
+
+  .expenses-amount-details-section {
+    width: 33%;
+  }
+}

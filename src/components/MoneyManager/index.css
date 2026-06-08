@@ -1,0 +1,164 @@
+.money-manager-container {
+  background-color: #ffffff;
+  min-height: 100vh;
+  padding: 35px;
+}
+
+.money-manager-bg-container {
+  background-image: URL('https://assets.ccbp.in/frontend/react-js/money-manager/money-manager-bg.png');
+  background-size: cover;
+  width: 100%;
+  border-radius: 20px;
+  padding: 25px 10px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.heading {
+  color: #475569;
+  font-family: 'Roboto';
+  font-size: 30px;
+  font-weight: 500;
+  margin-bottom: 0;
+}
+
+.info {
+  color: #475569;
+  font-family: 'Roboto';
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.span-money {
+  color: #0b69ff;
+  font-weight: 600;
+}
+
+.add-transaction-container {
+  background-color: transparent;
+  border: 2px solid #cbd5e1;
+  border-radius: 20px;
+  padding: 30px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  margin: 15px;
+}
+
+.transaction-heading {
+  color: #475569;
+  font-family: 'Roboto';
+  font-size: 30px;
+  font-weight: 500;
+}
+
+.label-styles {
+  color: #7e858e;
+  font-family: 'Roboto';
+  font-size: 18px;
+  font-weight: 500;
+  margin-top: 20px;
+  margin-bottom: 10px;
+}
+
+.input-styles {
+  border: 1px solid #cbd5e1;
+  border-radius: 5px;
+  padding: 15px 20px;
+  font-family: 'Roboto';
+  font-size: 16px;
+  font-weight: 500;
+  outline: none;
+  width: 100%;
+}
+
+.add-button {
+  color: #ffffff;
+  background-color: #0b69ff;
+  font-family: 'Roboto';
+  font-size: 20px;
+  font-weight: 500;
+  padding: 10px 22px;
+  border: none;
+  border-radius: 8px;
+  outline: none;
+  cursor: pointer;
+  margin-top: 20px;
+}
+
+.transaction-history-container {
+  background-color: transparent;
+  border: 2px solid #cbd5e1;
+  border-radius: 20px;
+  padding: 30px;
+  min-height: 512px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  margin: 15px;
+}
+
+.history-heading {
+  color: #475569;
+  font-family: 'Roboto';
+  font-size: 30px;
+  font-weight: 500;
+}
+
+.history-container {
+  width: 100%;
+  background-color: transparent;
+  border: 2px solid #d7dfe9;
+  border-bottom: 0px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.each-transaction-titles {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  border-bottom: 2px solid #d7dfe9;
+}
+
+.history-table-header {
+  width: 25%;
+  color: #1e293b;
+  font-family: 'Roboto';
+  font-size: 18px;
+  font-weight: 500;
+  margin-left: 20px;
+}
+
+ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+}
+
+@media screen and (min-width: 768px) {
+  .money-manager-bg-container {
+    align-items: flex-start;
+    padding-left: 45px;
+    margin-bottom: 20px;
+  }
+
+  .transaction-container {
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+  }
+
+  .add-transaction-container {
+    width: 50%;
+  }
+
+  .transaction-history-container {
+    width: 50%;
+  }
+}
